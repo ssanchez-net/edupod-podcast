@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+<rss xmlns:atom="[http://www.w3.org/2005/Atom](http://www.w3.org/2005/Atom)" xmlns:itunes="[http://www.itunes.com/dtds/podcast-1.0.dtd](http://www.itunes.com/dtds/podcast-1.0.dtd)" version="2.0">
   <channel>
     <atom:link href="https://ssanchez-net.github.io/edupod-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <title>Edu Radar</title>
@@ -23,6 +23,32 @@
     <itunes:category text="Education">
       <itunes:category text="Technology" />
     </itunes:category>
+    <item>
+      <title>Ep. 11: Google frena su IA en las aulas, el adiós al ensayo escolar y el valor de los recursos abiertos</title>
+      <description>¡Bienvenidos a Edu Radar! En esta edición del 18 de diciembre de 2026 analizamos los cambios más profundos en las aulas y la educación superior:
+• Google da marcha atrás y permitirá separar su buscador de la inteligencia artificial en escuelas tras un acuerdo histórico con la FTC.
+• El ensayo tradicional como sustituto del pensamiento complejo: ¿cómo reinventar la evaluación en tiempos de IA?
+• Pertenencia y comunidad: lo que los algoritmos nunca podrán medir en las escuelas.
+• Recursos Educativos Abiertos y la aprobación del College Transparency Act en el Senado.
+¿Están nuestras escuelas priorizando la genuina conexión humana o nos estamos dejando deslumbrar por la velocidad de la tecnología?
+¡Suscríbete en Spotify y Apple Podcasts para no perderte ningún episodio!</description>
+      <itunes:summary>¡Bienvenidos a Edu Radar! En esta edición del 18 de diciembre de 2026 analizamos los cambios más profundos en las aulas y la educación superior:
+• Google da marcha atrás y permitirá separar su buscador de la inteligencia artificial en escuelas tras un acuerdo histórico con la FTC.
+• El ensayo tradicional como sustituto del pensamiento complejo: ¿cómo reinventar la evaluación en tiempos de IA?
+• Pertenencia y comunidad: lo que los algoritmos nunca podrán medir en las escuelas.
+• Recursos Educativos Abiertos y la aprobación del College Transparency Act en el Senado.
+¿Están nuestras escuelas priorizando la genuina conexión humana o nos estamos dejando deslumbrar por la velocidad de la tecnología?
+¡Suscríbete en Spotify y Apple Podcasts para no perderte ningún episodio!</itunes:summary>
+      <pubDate>Fri, 18 Dec 2026 13:13:07 +0000</pubDate>
+      <guid isPermaLink="false">eduradar-ep-11-18122026</guid>
+      <enclosure url="https://ssanchez-net.github.io/edupod-podcast/episodio_ep18122026.mp3" length="9589293" type="audio/mpeg" />
+      <itunes:duration>399</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>11</itunes:episode>
+      <itunes:image href="https://ssanchez-net.github.io/edupod-podcast/portada.jpg" />
+    </item>
     <item>
       <title>Ep. 10: Prohibición de móviles en aulas, rebelión contra la IA de Google y la millonaria ruptura de Purdue</title>
       <description>¡Bienvenidos al episodio 10 de Edu Radar! Hoy analizamos las noticias más candentes que transforman el ecosistema educativo este 15 de diciembre de 2026:
