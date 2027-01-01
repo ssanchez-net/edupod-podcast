@@ -24,6 +24,30 @@
       <itunes:category text="Technology" />
     </itunes:category>
     <item>
+      <title>Ep. 14: Ciberseguridad en el aula, ansiedad matemática y la IA que escucha a tus estudiantes</title>
+      <description>¡Feliz Año Nuevo! Iniciamos el 2027 analizando el panorama educativo y tecnológico en Edu Radar:
+• Ciberseguridad escolar tras el reciente incidente de MagicSchool AI.
+• Nueva IA que transcribe y analiza debates grupales de estudiantes de inglés.
+• El impacto de la ansiedad matemática docente en las aulas de primaria.
+• Estrategias de escritura auténtica en los primeros grados.
+¿Está la inteligencia artificial lista para entrar de lleno a la evaluación oral sin vulnerar la privacidad escolar? ¡Suscríbete y déjanos tu opinión en los comentarios!</description>
+      <itunes:summary>¡Feliz Año Nuevo! Iniciamos el 2027 analizando el panorama educativo y tecnológico en Edu Radar:
+• Ciberseguridad escolar tras el reciente incidente de MagicSchool AI.
+• Nueva IA que transcribe y analiza debates grupales de estudiantes de inglés.
+• El impacto de la ansiedad matemática docente en las aulas de primaria.
+• Estrategias de escritura auténtica en los primeros grados.
+¿Está la inteligencia artificial lista para entrar de lleno a la evaluación oral sin vulnerar la privacidad escolar? ¡Suscríbete y déjanos tu opinión en los comentarios!</itunes:summary>
+      <pubDate>Fri, 01 Jan 2027 15:16:53 +0000</pubDate>
+      <guid isPermaLink="false">eduradar-ep-14-01012027</guid>
+      <enclosure url="https://ssanchez-net.github.io/edupod-podcast/episodio_ep01012027.mp3" length="9351405" type="audio/mpeg" />
+      <itunes:duration>389</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>14</itunes:episode>
+      <itunes:image href="https://ssanchez-net.github.io/edupod-podcast/portada.jpg" />
+    </item>
+    <item>
       <title>Ep. 13: IA en las aulas, regulaciones universitarias y el pulso contra Big Tech en Edu Radar</title>
       <description>Bienvenidos a un nuevo episodio de Edu Radar. En esta entrega de cierre de año analizamos los temas más candentes del mundo educativo y la tecnología. Hoy conversamos sobre herramientas de inteligencia artificial que ayudan a profesores novatos a planificar clases para estudiantes de inglés, las fascinantes y complejas opiniones de estudiantes sobredotados sobre el uso de tutores de IA en cursos avanzados, y el chatbot que simula ser un alumno de tercer grado para entrenar docentes.
 
